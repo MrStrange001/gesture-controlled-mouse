@@ -1,5 +1,10 @@
+# Ignore virtual environments
 venv/
 Lib/
 Scripts/
 __pycache__/
 *.pyc
+
+# Ignore installed packages
+*.pyd
+*.dll
