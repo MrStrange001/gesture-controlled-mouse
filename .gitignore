@@ -1,10 +1,12 @@
-# Ignore virtual environments
+# Virtual environment
 venv/
 Lib/
 Scripts/
+
+# Python cache
 __pycache__/
 *.pyc
 
-# Ignore installed packages
+# Compiled binaries
 *.pyd
 *.dll
