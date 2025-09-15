@@ -1,12 +1,22 @@
-# Virtual environment
+# Ignore virtual environments
+gesture-controlled-mouse/
 venv/
-Lib/
-Scripts/
+.venv/
 
-# Python cache
+# Ignore python cache and compiled files
 __pycache__/
 *.pyc
-
-# Compiled binaries
+*.pyo
 *.pyd
+
+# Ignore binaries
 *.dll
+*.so
+*.dylib
+*.exe
+*.log
+
+# Ignore IDE/system files
+.DS_Store
+.idea/
+.vscode/
